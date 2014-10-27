@@ -1,1 +1,1 @@
-![PageConverter](http://www.primaresearch.org/www/media/tools/PageConverterValidator2.png)
+![PageConverter](http://www.primaresearch.org/www/media/tools/PAGEConverterValidator2.png)
